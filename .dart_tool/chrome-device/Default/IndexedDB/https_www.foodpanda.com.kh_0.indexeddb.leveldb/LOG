@@ -1,0 +1,6 @@
+2026/12/02-20:24:01.525 6628 Creating DB C:\Users\Sanru\AppData\Local\Temp\flutter_tools.e1cffb6b\flutter_tools_chrome_device.152615d\Default\IndexedDB\https_www.foodpanda.com.kh_0.indexeddb.leveldb since it was missing.
+2026/12/02-20:24:01.540 6628 Reusing MANIFEST C:\Users\Sanru\AppData\Local\Temp\flutter_tools.e1cffb6b\flutter_tools_chrome_device.152615d\Default\IndexedDB\https_www.foodpanda.com.kh_0.indexeddb.leveldb/MANIFEST-000001
+2026/12/02-21:32:58.084 cd4 Level-0 table #5: started
+2026/12/02-21:32:58.095 cd4 Level-0 table #5: 44810 bytes OK
+2026/12/02-21:32:58.104 cd4 Delete type=0 #3
+2026/12/02-21:32:58.104 cd4 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
